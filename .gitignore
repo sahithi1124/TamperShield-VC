@@ -1,0 +1,23 @@
+# Python cache
+**/__pycache__/
+*.pyc
+
+# Logs (application runtime)
+logs/activity.log
+logs/
+
+# Generated shares / recovered outputs
+output/
+
+# Temporary uploaded input images
+input/
+
+# Hash output files
+output/hashes/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+
